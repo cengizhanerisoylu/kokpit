@@ -1,0 +1,11 @@
+{
+  "name": "Berber Kokpiti",
+  "short_name": "Kokpit",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#12070a",
+  "theme_color": "#12070a",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
